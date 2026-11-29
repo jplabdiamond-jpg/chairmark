@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import PlatformEntry from '../components/PlatformEntry.astro';
+import data from '../data/platforms.json';
+---
+<Base
+  page="/pricing"
+  title="Pricing index"
+  description="Published pricing for Boulevard, Mangomint, GlossGenius, Vagaro and Zenoti, read from each vendor's own page and date-stamped, with the caveats each page omits."
+>
+  <section class="hero">
+    <div class="wrap">
+      <p class="label">Pricing index</p>
+      <h1>What salon &amp; med spa software publishes</h1>
+      <p class="lede measure">
+        Every figure below was read from the vendor&rsquo;s own pricing page, not from a directory or
+        a review site. Where a vendor publishes nothing, that is what this page says. We do not
+        reproduce third-party estimates as fact.
+      </p>
+      <p><span class="stamp">All entries verified {data.verifiedOn}</span></p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    {data.platforms.map((p) => <PlatformEntry p={p} verifiedOn={data.verifiedOn} />)}
+  </div>
+</Base>

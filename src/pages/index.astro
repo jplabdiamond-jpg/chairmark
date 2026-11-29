@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/platforms.json';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('posts')).sort((a, b) => b.data.published.localeCompare(a.data.published));
+const money = (n) => '$' + Number(n).toLocaleString('en-US');
+const verifiedCount = data.platforms.filter((p) => p.status === 'verified').length;
+---
+<Base
+  title={null}
+  description="Salon and med spa software pricing, read off each vendor's own page and date-stamped. Boulevard, Mangomint, GlossGenius, Vagaro and Zenoti compared on what they actually publish."
+>
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="label">The problem</p>
+        <h1>Nobody can tell you what this software costs.</h1>
+        <p class="lede measure">
+          Four review sites quote four different prices for the same Boulevard plan. None matches
+          Boulevard&rsquo;s page. One major vendor publishes a staff slider with no prices attached;
+          another publishes nothing at all. Chairmark reads each price off the vendor&rsquo;s own
+          pricing page, records the date, and says so plainly when there is nothing to read.
+        </p>
+        <p class="measure">
+          No star ratings. No ranked &ldquo;best of&rdquo; order sold to the highest bidder. Just the
+          published figure, the asterisk attached to it, and the arithmetic you would otherwise do
+          yourself.
+        </p>
+        <a class="btn" href="/pricing">Open the pricing index</a>
+      </div>
+
+      <aside class="hero__side">
+        <span class="stamp">Verified {data.verifiedOn}</span>
+        <dl>
+          <dt>Platforms tracked</dt>
+          <dd>{data.platforms.length}</dd>
+          <dt>Fully published pricing</dt>
+          <dd>{verifiedCount} of {data.platforms.length}</dd>
+          <dt>Publish no card rates</dt>
+          <dd>3 of {data.platforms.length}</dd>
+          <dt>Publish no prices at all</dt>
+          <dd>1 of {data.platforms.length}</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>The same salon, priced five ways</h2>
+    <p class="measure">{data.scenario.label}. Every figure traces to a vendor pricing page read on {data.verifiedOn}.</p>
+
+    <div class="table-scroll">
+      <table class="data">
+        <caption>Monthly subscription, excluding card processing</caption>
+        <thead>
+          <tr><th scope="col">Platform</th><th scope="col">Plan</th><th scope="col" class="num">Monthly</th><th scope="col">Basis</th></tr>
+        </thead>
+        <tbody>
+          {data.scenario.rows.map((r) => (
+            <tr>
+              <td class="name">{r.platform}</td>
+              <td class="note">{r.plan}</td>
+              <td class="num">{r.monthly === null ? <span class="price--none">not published</span> : <span class="price">{money(r.monthly)}</span>}</td>
+              <td class="note">{r.note}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout measure">
+      <p>
+        Two of the five cannot be priced for this salon from public information. That is the finding,
+        not a gap in the research &mdash; and it is why a subscription table is never the whole answer.
+        Card processing is usually the larger number, and three of these five do not publish it.
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Articles</h2>
+    <ul class="postlist">
+      {posts.map((p) => (
+        <li>
+          <a href={`/articles/${p.id}`}>{p.data.title}</a>
+          <p>{p.data.description}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

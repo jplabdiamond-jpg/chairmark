@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('posts')).sort((a, b) => b.data.published.localeCompare(a.data.published));
+---
+<Base page="/articles" title="Articles" description="Comparisons and analysis of salon and med spa software pricing, built on vendor-published figures.">
+  <section class="hero">
+    <div class="wrap">
+      <p class="label">Articles</p>
+      <h1>Comparisons, worked out</h1>
+      <p class="lede measure">Each piece starts from the published price and does the arithmetic the pricing page leaves to you.</p>
+    </div>
+  </section>
+  <section class="wrap">
+    <ul class="postlist">
+      {posts.map((p) => (
+        <li>
+          <a href={`/articles/${p.id}`}>{p.data.title}</a>
+          <p>{p.data.description}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

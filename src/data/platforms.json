@@ -1,0 +1,134 @@
+{
+  "verifiedOn": "2026-11-29",
+  "currency": "USD",
+  "platforms": [
+    {
+      "slug": "boulevard",
+      "name": "Boulevard",
+      "source": "https://www.joinblvd.com/pricing",
+      "status": "verified",
+      "model": "Per location, tiered",
+      "segment": "Salon & med spa with front-desk staff",
+      "plans": [
+        { "name": "Essentials", "price": 143, "basis": "1 location, up to 5 providers" },
+        { "name": "Premier", "price": 234, "standard": 293, "basis": "per location, unlimited professionals", "promo": true },
+        { "name": "Prestige", "price": 328, "standard": 410, "basis": "per location", "promo": true },
+        { "name": "Enterprise", "price": null, "basis": "bespoke, by consultation" }
+      ],
+      "addons": [
+        { "name": "Forms", "price": "from $65/mo per location" },
+        { "name": "QuickBooks", "price": "$45/mo per location" },
+        { "name": "ePrescribe", "price": "$45 per prescriber" },
+        { "name": "AI Scribe", "price": "$49/mo per service provider" },
+        { "name": "Email blasts", "price": "$0.01 per email beyond plan allowance" }
+      ],
+      "processing": "Not published. Boulevard Offset passes a 3% fee to clients; you pay 1%.",
+      "caveats": [
+        "Premier and Prestige prices are a limited-time fall offer for new customers only. No end date is given.",
+        "The page has a Monthly/Annually toggle marked Save 10% but does not state which billing view the listed prices reflect.",
+        "Essentials shows no standard price, so there is no way to tell whether $143 is also promotional."
+      ]
+    },
+    {
+      "slug": "mangomint",
+      "name": "Mangomint",
+      "source": "https://www.mangomint.com/pricing/",
+      "status": "verified",
+      "model": "Per location + per user",
+      "segment": "Boutique salon & med spa",
+      "formula": { "perLocation": 120, "perUser": 10 },
+      "plans": [
+        { "name": "Platform (single tier)", "price": 120, "basis": "per location, plus $10 per user" }
+      ],
+      "addons": [
+        { "name": "Phone", "price": "$70/mo per line" },
+        { "name": "Marketing", "price": "from $30/mo (3,500 credits) up to $300/mo (60,000 credits)" },
+        { "name": "Payroll", "price": "$50/mo + $8 per worker" }
+      ],
+      "processing": "In person 2.45% + 15c. Virtual 2.90% + 30c. Custom rates for large businesses.",
+      "caveats": [
+        "There are no named tiers. Every customer is on one platform and the bill is driven by location and user count.",
+        "Anyone with a profile counts as a user, including front-desk staff and booth renters.",
+        "Pricing for the Mira AI receptionist is not published."
+      ]
+    },
+    {
+      "slug": "glossgenius",
+      "name": "GlossGenius",
+      "source": "https://glossgenius.com/pricing",
+      "status": "verified",
+      "model": "Flat tiers, team-size banded",
+      "segment": "Solo to mid-size; separate aesthetics tiers",
+      "plans": [
+        { "name": "Standard", "price": 28, "annual": 24, "basis": "businesses just starting out" },
+        { "name": "Gold", "price": 56, "annual": 48, "basis": "up to 9 staff" },
+        { "name": "Platinum", "price": 168, "annual": 148, "basis": "teams of 10+" },
+        { "name": "Practice Essentials", "price": 168, "annual": 148, "basis": "aesthetics, essential EMR" },
+        { "name": "Practice Advanced", "price": 298, "annual": 248, "basis": "unlimited providers, full AI clinical suite" }
+      ],
+      "addons": [
+        { "name": "Payroll", "price": "$40/mo + $6 per seat" },
+        { "name": "Reception by GlossGenius", "price": "$50/mo" }
+      ],
+      "processing": "In person 2.4% + $0.15. Online invoicing 2.9% + $0.30. Card-on-file, online or key-in 3.4% + $0.15. Instant payouts add a flat 1.8%.",
+      "caveats": [
+        "The FAQ quotes starting prices using annual-billing figures ($24, $48, $148), not the monthly figures.",
+        "Stated annual savings percentages do not match the arithmetic on the listed prices."
+      ]
+    },
+    {
+      "slug": "vagaro",
+      "name": "Vagaro",
+      "source": "https://www.vagaro.com/pricing",
+      "status": "partial",
+      "model": "Scales with bookable calendars, prices unpublished",
+      "segment": "Solo to small team",
+      "plans": [
+        { "name": "Base (Just Me)", "price": 23.99, "standard": 30, "basis": "exclusive rate for the first 6 months", "promo": true },
+        { "name": "2-7+ calendars", "price": null, "basis": "slider exists; no price published per tier" }
+      ],
+      "addons": [
+        { "name": "Text Marketing", "price": "from $20/mo" },
+        { "name": "Forms", "price": "$10/mo" },
+        { "name": "Online Shopping Cart", "price": "$10/mo" },
+        { "name": "Vagaro MySite", "price": "$20/mo" },
+        { "name": "Branded App", "price": "$100/mo" },
+        { "name": "Payroll", "price": "$34/mo + $5 per employee" },
+        { "name": "QuickBooks / Xero", "price": "$10/mo / $30/mo" },
+        { "name": "Data Lake", "price": "$40/mo" }
+      ],
+      "processing": "Not published. A free card reader requires Vagaro Merchant Services and a 12-month processing commitment, or a $150 early cancellation fee.",
+      "caveats": [
+        "The $30.00 shown above the promotional price is not labelled as the standard rate anywhere on the page.",
+        "The staff-count slider changes the plan but no price is published for any tier above Just Me, so a team cost cannot be determined from published pricing.",
+        "No multi-location pricing is published.",
+        "The 30-day trial excludes email marketing, text marketing and the branded app."
+      ]
+    },
+    {
+      "slug": "zenoti",
+      "name": "Zenoti",
+      "source": "https://www.zenoti.com/",
+      "status": "unpublished",
+      "model": "Quote only",
+      "segment": "Chains and multi-location groups",
+      "plans": [],
+      "addons": [],
+      "processing": "Not published.",
+      "caveats": [
+        "Zenoti publishes no prices. Every figure circulating online is a third-party estimate, and we do not reproduce estimates as fact.",
+        "Zenoti runs technology/integration and referral partner programs, so some published comparisons of its competitors are written by Zenoti itself."
+      ]
+    }
+  ],
+  "scenario": {
+    "label": "One location, five providers, no add-ons, monthly billing",
+    "rows": [
+      { "platform": "GlossGenius", "plan": "Gold", "monthly": 56, "note": "covers up to 9 staff" },
+      { "platform": "Boulevard", "plan": "Essentials", "monthly": 143, "note": "covers up to 5 providers" },
+      { "platform": "Mangomint", "plan": "Platform", "monthly": 170, "note": "$120 location + 5 x $10 user" },
+      { "platform": "Vagaro", "plan": "Base", "monthly": null, "note": "no price published for a 5-calendar team" },
+      { "platform": "Zenoti", "plan": "Quote only", "monthly": null, "note": "no published pricing" }
+    ]
+  }
+}

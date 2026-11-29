@@ -1,0 +1,65 @@
+---
+const { p } = Astro.props;
+const statusLabel = { verified: 'Verified from vendor page', partial: 'Partially published', unpublished: 'No published pricing' };
+const money = (n) => '$' + (Number.isInteger(n) ? n.toLocaleString('en-US') : n.toFixed(2));
+---
+<section class="entry" id={p.slug}>
+  <div class="entry__head">
+    <h2>{p.name}</h2>
+    <span class={`status status--${p.status}`}>{statusLabel[p.status]}</span>
+  </div>
+  <p class="entry__meta">{p.model} &middot; {p.segment}</p>
+
+  {p.plans.length > 0 && (
+    <div class="table-scroll">
+      <table class="data">
+        <caption>Published plan pricing</caption>
+        <thead>
+          <tr><th scope="col">Plan</th><th scope="col" class="num">Monthly</th><th scope="col">Basis</th></tr>
+        </thead>
+        <tbody>
+          {p.plans.map((pl) => (
+            <tr>
+              <td class="name">{pl.name}</td>
+              <td class="num">
+                {pl.price === null ? (
+                  <span class="price--none">not published</span>
+                ) : (
+                  <>
+                    <span class="price">{money(pl.price)}</span>
+                    {pl.standard && <span class="price--struck">{money(pl.standard)}</span>}
+                  </>
+                )}
+              </td>
+              <td class="note">{pl.basis}{pl.promo ? ' — promotional' : ''}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  <p class="source-line">
+    Read from <a href={p.source} rel="nofollow noopener">{p.source.replace(/^https?:\/\//, '')}</a> on {Astro.props.verifiedOn}.
+  </p>
+
+  {p.addons.length > 0 && (
+    <div class="table-scroll">
+      <table class="data">
+        <caption>Add-ons priced separately</caption>
+        <thead><tr><th scope="col">Add-on</th><th scope="col">Price</th></tr></thead>
+        <tbody>
+          {p.addons.map((a) => (<tr><td class="name">{a.name}</td><td class="note">{a.price}</td></tr>))}
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  <h3>Card processing</h3>
+  <p class="measure">{p.processing}</p>
+
+  <div class="panel">
+    <span class="label">What the pricing page does not tell you</span>
+    <ul>{p.caveats.map((c) => <li>{c}</li>)}</ul>
+  </div>
+</section>

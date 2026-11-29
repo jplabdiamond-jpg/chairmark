@@ -1,0 +1,74 @@
+---
+import '../styles/global.css';
+import data from '../data/platforms.json';
+
+const { title, description, page = '' } = Astro.props;
+const fullTitle = title ? `${title} — Chairmark` : 'Chairmark — Verified pricing for salon & med spa software';
+const nav = [
+  { href: '/pricing', label: 'Pricing index' },
+  { href: '/articles', label: 'Articles' },
+  { href: '/methodology', label: 'Methodology' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="masthead">
+      <div class="wrap masthead__inner">
+        <a class="wordmark" href="/">Chair<span>mark</span></a>
+        <p class="masthead__tag">Verified pricing for salon &amp; med spa software</p>
+        <nav class="nav" aria-label="Sections">
+          {nav.map((n) => <a href={n.href} aria-current={page === n.href ? 'page' : undefined}>{n.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <div class="masthead__rule"></div>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__grid">
+        <div>
+          <p><strong>Chairmark</strong> reads every price off the vendor&rsquo;s own pricing page, records the date it was read, and says plainly when a vendor publishes nothing at all.</p>
+          <p>Prices in this edition were last verified on <strong>{data.verifiedOn}</strong>. Software pricing changes without notice; check the vendor page before you buy.</p>
+        </div>
+        <div>
+          <p class="label">Sections</p>
+          <ul>
+            <li><a href="/pricing">Pricing index</a></li>
+            <li><a href="/articles">Articles</a></li>
+            <li><a href="/methodology">Methodology</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">About</p>
+          <ul>
+            <li><a href="/about">About Chairmark</a></li>
+            <li><a href="/disclosure">Affiliate disclosure</a></li>
+          </ul>
+          <p style="margin-top:1rem">Some links on this site are affiliate links. We may earn a commission if you buy through them. It never changes a price we report or the order of a table. <a href="/disclosure">Full disclosure</a>.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

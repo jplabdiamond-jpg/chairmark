@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+<Base title={post.data.title} description={post.data.description}>
+  <article class="wrap" style="padding-top:3rem">
+    <p class="label">{post.data.kind}</p>
+    <h1 class="measure">{post.data.title}</h1>
+    <p class="lede measure">{post.data.description}</p>
+    <div class="byline">
+      <span class="stamp">Figures verified {post.data.verified}</span>
+      <span class="label">Published {post.data.published}</span>
+    </div>
+    <div class="prose">
+      <Content />
+    </div>
+    <div class="cta">
+      <span class="cta__label">Before you buy</span>
+      <p>Prices move without notice and promotional tiers expire. Open the vendor&rsquo;s page and check the figure against the date stamp above, then ask for the card processing rate in writing.</p>
+      <a class="btn" href="/pricing">Pricing index</a>
+    </div>
+  </article>
+</Base>

@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../data/platforms.json';
+---
+<Base page="/methodology" title="Methodology" description="How Chairmark collects, dates and corrects software pricing, and what the status labels mean.">
+  <section class="hero">
+    <div class="wrap">
+      <p class="label">Methodology</p>
+      <h1>How these numbers are collected</h1>
+      <p class="lede measure">The whole value of this site is that a figure can be traced to a page and a date. Here is the procedure, so you can check it.</p>
+    </div>
+  </section>
+
+  <section class="wrap prose">
+    <h2>Where a price comes from</h2>
+    <p>Every figure is read from the vendor&rsquo;s own public pricing page. We do not take prices from software directories, review sites, sales emails or our own earlier notes. If the vendor does not publish a number, no number appears.</p>
+    <p>Each entry carries the URL it came from and the date it was read. The current edition was verified on <strong>{data.verifiedOn}</strong>.</p>
+
+    <h2>What the status labels mean</h2>
+    <ul>
+      <li><strong>Verified</strong> &mdash; the vendor publishes a complete plan price list we could read in full.</li>
+      <li><strong>Partially published</strong> &mdash; some prices are published but a plan, tier or scaling rule is priced on the page without a figure.</li>
+      <li><strong>No published pricing</strong> &mdash; quote only. Third-party estimates exist; we do not print them as fact.</li>
+    </ul>
+
+    <h2>Promotional prices</h2>
+    <p>Where a vendor shows a discounted price, we print the discounted figure and the standard figure side by side, with the standard one struck through, and we say in the caveats that it is promotional. A promotional price with no stated end date is treated as promotional, not standard.</p>
+
+    <h2>What we deliberately do not do</h2>
+    <ul>
+      <li><strong>No star ratings.</strong> A single score hides the trade-off that actually decides a purchase.</li>
+      <li><strong>No ranked &ldquo;best of&rdquo; order.</strong> Tables are ordered by price or alphabetically, never by what a vendor pays.</li>
+      <li><strong>No estimates presented as prices.</strong> &ldquo;Typically around&rdquo; is how a wrong number enters circulation.</li>
+      <li><strong>No undated figures.</strong> An undated software price is a rumour.</li>
+    </ul>
+
+    <h2>Re-verification</h2>
+    <p>The index is re-read on a quarterly cycle and after any vendor announcement we become aware of. The date stamp on each entry is the date it was last read, not the date the page was published. If a stamp is more than one quarter old, treat the figure as indicative and check the vendor page.</p>
+
+    <h2>Corrections</h2>
+    <p>If a figure here does not match what a vendor currently publishes, it is an error and we want to fix it. Corrections are made in place and the date stamp is updated.</p>
+
+    <h2>How this site is paid for</h2>
+    <p>Some outbound links are affiliate links. Commission never changes a reported price, a table order, or whether a caveat is printed. The <a href="/disclosure">disclosure page</a> sets out the arrangement in full.</p>
+  </section>
+</Base>
