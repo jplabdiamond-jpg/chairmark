@@ -4,6 +4,6 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://chairmark.pages.dev',
   trailingSlash: 'ignore',
-  build: { format: 'directory' },
+  build: { format: 'directory', assets: 'assets' },
   integrations: [sitemap()],
 });
