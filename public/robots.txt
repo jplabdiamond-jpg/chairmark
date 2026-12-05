@@ -1,3 +1,12 @@
+# Crawling is allowed on purpose. Every page carries a noindex tag while the site
+# runs on its temporary *.workers.dev host, and a crawler has to be able to fetch a
+# page to see that tag — blocking here would leave the URLs indexable by reference
+# and the noindex unread.
+#
+# When the custom domain goes live: flip NOINDEX in src/site.ts, set `site` in
+# astro.config.mjs, and uncomment the Sitemap line below with the real host.
+
 User-agent: *
 Allow: /
-Sitemap: https://chairmark.pages.dev/sitemap-index.xml
+
+# Sitemap: https://REAL-DOMAIN/sitemap-index.xml

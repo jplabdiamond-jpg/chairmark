@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import data from '../data/platforms.json';
+import { NOINDEX } from '../site';
 
 const { title, description, page = '' } = Astro.props;
 const fullTitle = title ? `${title} — Chairmark` : 'Chairmark — Verified pricing for salon & med spa software';
@@ -17,6 +18,7 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {NOINDEX && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />

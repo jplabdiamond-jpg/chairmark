@@ -34,23 +34,35 @@ This is the operational core of the site. Do it every quarter, and after any ven
 `verifiedOn` renders in the masthead stamp, the footer and every table caption. If it is stale,
 the whole site's claim is stale. This is the one maintenance task that cannot be skipped.
 
+## Search visibility — currently OFF
+
+`src/site.ts` exports `NOINDEX = true`, so every page is served
+`<meta name="robots" content="noindex, nofollow">`. The site runs on a temporary
+`*.workers.dev` host; indexing it would turn the eventual move to a real domain into
+a redirect-and-canonical migration.
+
+Turning it on is three edits, done together:
+
+1. `src/site.ts` — `NOINDEX = false`
+2. `astro.config.mjs` — `site` to the real origin (it is still a placeholder)
+3. `public/robots.txt` — uncomment the `Sitemap:` line with the real host
+
+Until then `site` is wrong on purpose and nothing depends on it being right.
+
 ## Deployment
 
-Pushes to `main` build and publish to the Cloudflare Pages project `chairmark`
-(account `jp.lab.diamond@gmail.com`, ID `7969ecaa0a1b9bacae1861547c2ec3fe`).
+Cloudflare **Workers Builds**, connected to this repo. Not Pages — the deploy command is
+`npx wrangler deploy`, and `wrangler.jsonc` serves `./dist` as static assets.
 
-Required repo secret:
-
-| Secret | Value |
+| Setting | Value |
 | --- | --- |
-| `CLOUDFLARE_API_TOKEN` | Cloudflare API token, permission `Account > Cloudflare Pages > Edit` |
+| Build command | `npm run build` |
+| Deploy command | `npx wrangler deploy` |
+| Root directory | `/` |
+| Node version | pinned by `.nvmrc` (Astro 7 needs >= 22.23.4) |
 
-The Pages project must exist before the first run: Cloudflare dashboard > Workers & Pages >
-Create > Pages > Direct Upload > name it `chairmark`. After that every push deploys.
-
-**Alternative:** this account's Cloudflare Pages GitHub App already has All-repositories access, so
-Pages Git integration also works (build command `npm run build`, output directory `dist`). If you
-use that route, delete `.github/workflows/deploy.yml` so the site is not deployed twice.
+There is no GitHub Actions workflow and no API-token secret; Cloudflare builds from the repo
+directly. Pushing to `main` is what ships.
 
 ## Monetisation — not yet wired
 
