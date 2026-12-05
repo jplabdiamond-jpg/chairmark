@@ -1,30 +1,66 @@
 {
-  "verifiedOn": "2026-11-29",
+  "lastUpdated": "2026-12-05",
   "currency": "USD",
   "platforms": [
     {
       "slug": "boulevard",
       "name": "Boulevard",
       "source": "https://www.joinblvd.com/pricing",
+      "verifiedOn": "2026-11-29",
       "status": "verified",
       "model": "Per location, tiered",
       "segment": "Salon & med spa with front-desk staff",
       "plans": [
-        { "name": "Essentials", "price": 143, "basis": "1 location, up to 5 providers" },
-        { "name": "Premier", "price": 234, "standard": 293, "basis": "per location, unlimited professionals", "promo": true },
-        { "name": "Prestige", "price": 328, "standard": 410, "basis": "per location", "promo": true },
-        { "name": "Enterprise", "price": null, "basis": "bespoke, by consultation" }
+        {
+          "name": "Essentials",
+          "price": 143,
+          "basis": "1 location, up to 5 providers"
+        },
+        {
+          "name": "Premier",
+          "price": 234,
+          "standard": 293,
+          "basis": "per location, unlimited professionals",
+          "promo": true
+        },
+        {
+          "name": "Prestige",
+          "price": 328,
+          "standard": 410,
+          "basis": "per location",
+          "promo": true
+        },
+        {
+          "name": "Enterprise",
+          "price": null,
+          "basis": "bespoke, by consultation"
+        }
       ],
       "addons": [
-        { "name": "Forms", "price": "from $65/mo per location" },
-        { "name": "QuickBooks", "price": "$45/mo per location" },
-        { "name": "ePrescribe", "price": "$45 per prescriber" },
-        { "name": "AI Scribe", "price": "$49/mo per service provider" },
-        { "name": "Email blasts", "price": "$0.01 per email beyond plan allowance" }
+        {
+          "name": "Forms",
+          "price": "from $65/mo per location"
+        },
+        {
+          "name": "QuickBooks",
+          "price": "$45/mo per location"
+        },
+        {
+          "name": "ePrescribe",
+          "price": "$45 per prescriber"
+        },
+        {
+          "name": "AI Scribe",
+          "price": "$49/mo per service provider"
+        },
+        {
+          "name": "Email blasts",
+          "price": "$0.01 per email beyond plan allowance"
+        }
       ],
       "processing": "Not published. Boulevard Offset passes a 3% fee to clients; you pay 1%.",
       "caveats": [
-        "Premier and Prestige prices are a limited-time fall offer for new customers only. No end date is given.",
+        "Premier and Prestige prices are a limited-time offer for new customers only. No end date is given.",
         "The page has a Monthly/Annually toggle marked Save 10% but does not state which billing view the listed prices reflect.",
         "Essentials shows no standard price, so there is no way to tell whether $143 is also promotional."
       ]
@@ -33,17 +69,30 @@
       "slug": "mangomint",
       "name": "Mangomint",
       "source": "https://www.mangomint.com/pricing/",
+      "verifiedOn": "2026-11-29",
       "status": "verified",
       "model": "Per location + per user",
       "segment": "Boutique salon & med spa",
-      "formula": { "perLocation": 120, "perUser": 10 },
       "plans": [
-        { "name": "Platform (single tier)", "price": 120, "basis": "per location, plus $10 per user" }
+        {
+          "name": "Platform (single tier)",
+          "price": 120,
+          "basis": "per location, plus $10 per user"
+        }
       ],
       "addons": [
-        { "name": "Phone", "price": "$70/mo per line" },
-        { "name": "Marketing", "price": "from $30/mo (3,500 credits) up to $300/mo (60,000 credits)" },
-        { "name": "Payroll", "price": "$50/mo + $8 per worker" }
+        {
+          "name": "Phone",
+          "price": "$70/mo per line"
+        },
+        {
+          "name": "Marketing",
+          "price": "from $30/mo (3,500 credits) up to $300/mo (60,000 credits)"
+        },
+        {
+          "name": "Payroll",
+          "price": "$50/mo + $8 per worker"
+        }
       ],
       "processing": "In person 2.45% + 15c. Virtual 2.90% + 30c. Custom rates for large businesses.",
       "caveats": [
@@ -56,19 +105,51 @@
       "slug": "glossgenius",
       "name": "GlossGenius",
       "source": "https://glossgenius.com/pricing",
+      "verifiedOn": "2026-11-29",
       "status": "verified",
       "model": "Flat tiers, team-size banded",
       "segment": "Solo to mid-size; separate aesthetics tiers",
       "plans": [
-        { "name": "Standard", "price": 28, "annual": 24, "basis": "businesses just starting out" },
-        { "name": "Gold", "price": 56, "annual": 48, "basis": "up to 9 staff" },
-        { "name": "Platinum", "price": 168, "annual": 148, "basis": "teams of 10+" },
-        { "name": "Practice Essentials", "price": 168, "annual": 148, "basis": "aesthetics, essential EMR" },
-        { "name": "Practice Advanced", "price": 298, "annual": 248, "basis": "unlimited providers, full AI clinical suite" }
+        {
+          "name": "Standard",
+          "price": 28,
+          "annual": 24,
+          "basis": "businesses just starting out"
+        },
+        {
+          "name": "Gold",
+          "price": 56,
+          "annual": 48,
+          "basis": "up to 9 staff"
+        },
+        {
+          "name": "Platinum",
+          "price": 168,
+          "annual": 148,
+          "basis": "teams of 10+"
+        },
+        {
+          "name": "Practice Essentials",
+          "price": 168,
+          "annual": 148,
+          "basis": "aesthetics, essential EMR"
+        },
+        {
+          "name": "Practice Advanced",
+          "price": 298,
+          "annual": 248,
+          "basis": "unlimited providers, full AI clinical suite"
+        }
       ],
       "addons": [
-        { "name": "Payroll", "price": "$40/mo + $6 per seat" },
-        { "name": "Reception by GlossGenius", "price": "$50/mo" }
+        {
+          "name": "Payroll",
+          "price": "$40/mo + $6 per seat"
+        },
+        {
+          "name": "Reception by GlossGenius",
+          "price": "$50/mo"
+        }
       ],
       "processing": "In person 2.4% + $0.15. Online invoicing 2.9% + $0.30. Card-on-file, online or key-in 3.4% + $0.15. Instant payouts add a flat 1.8%.",
       "caveats": [
@@ -77,25 +158,369 @@
       ]
     },
     {
+      "slug": "square-appointments",
+      "name": "Square Appointments",
+      "source": "https://squareup.com/us/en/appointments/pricing",
+      "verifiedOn": "2026-12-05",
+      "status": "verified",
+      "model": "Per location, tiered, free tier",
+      "segment": "Solo to multi-location salon; general-purpose POS",
+      "plans": [
+        {
+          "name": "Free",
+          "price": 0,
+          "basis": "per location"
+        },
+        {
+          "name": "Plus",
+          "price": 49,
+          "basis": "per location"
+        },
+        {
+          "name": "Premium",
+          "price": 149,
+          "basis": "per location"
+        },
+        {
+          "name": "Pro",
+          "price": null,
+          "basis": "custom pricing above $250,000 processed per year"
+        }
+      ],
+      "processing": "Free plan: 2.6% + 15c tap/dip/swipe, 3.3% + 30c online. Plus: 2.5% + 15c, 2.9% + 30c. Premium: 2.4% + 15c, 2.9% + 30c.",
+      "caveats": [
+        "The processing rate improves as the subscription rises, so the cheaper plan is not automatically the cheaper platform.",
+        "Plans are billed per location. The page does not state a staff limit on any tier, so a team cost cannot be derived from a headcount."
+      ],
+      "addons": []
+    },
+    {
+      "slug": "fresha",
+      "name": "Fresha",
+      "source": "https://fresha.com/pricing",
+      "verifiedOn": "2026-12-05",
+      "status": "verified",
+      "model": "Per bookable team member + marketplace commission",
+      "segment": "Solo to large salon; marketplace-driven",
+      "plans": [
+        {
+          "name": "Independent",
+          "price": 19.95,
+          "basis": "one bookable team member, single calendar column"
+        },
+        {
+          "name": "Team",
+          "price": 14.95,
+          "basis": "per bookable team member, unlimited members"
+        },
+        {
+          "name": "Enterprise",
+          "price": null,
+          "basis": "custom, over 20 team members"
+        }
+      ],
+      "addons": [
+        {
+          "name": "Marketplace new client fee",
+          "price": "20% one-time commission, minimum $6 per client"
+        },
+        {
+          "name": "AI Concierge (messaging)",
+          "price": "$29.95/mo per location"
+        },
+        {
+          "name": "AI Concierge (calls + messaging)",
+          "price": "$99.95/mo per location, 200 min then $0.60/min"
+        },
+        {
+          "name": "Client Loyalty",
+          "price": "$59.95/mo per location"
+        },
+        {
+          "name": "Insights",
+          "price": "$9.95/mo per bookable team member"
+        },
+        {
+          "name": "Data Connector",
+          "price": "$295/mo per location"
+        },
+        {
+          "name": "Texts",
+          "price": "100 free/mo, then $0.02 each; marketing texts $0.08"
+        },
+        {
+          "name": "Card terminal",
+          "price": "from $8.95/mo or $139 upfront"
+        }
+      ],
+      "processing": "Online 2.79% + $0.20. In person 2.29% + $0.20, plus $0.10 per Tap to Pay authorization. Manual entry 3.30% + $0.20. Klarna and Affirm 5.99% + $0.30.",
+      "caveats": [
+        "Fresha is widely described online, and in some of its own marketing pages, as subscription-free. The pricing page now lists a paid subscription on every tier.",
+        "The 20% new client fee applies only to clients who find you through the Fresha marketplace, never to returning clients or bookings from your own site and social channels.",
+        "The pricing page states a minimum fee of $6 per new client and lists no maximum, although Fresha's help centre refers to a cap for higher-value services.",
+        "Fresha's pricing page varies by country; these are the figures served to a US visitor.",
+        "Rates are exclusive of local sales taxes."
+      ]
+    },
+    {
+      "slug": "jane",
+      "name": "Jane",
+      "source": "https://jane.app/pricing",
+      "verifiedOn": "2026-12-05",
+      "status": "verified",
+      "model": "Tiered base + per practitioner",
+      "segment": "Clinics and clinical aesthetics",
+      "plans": [
+        {
+          "name": "Balance",
+          "price": 59,
+          "basis": "1 practitioner profile, 20 appointments per month"
+        },
+        {
+          "name": "Practice",
+          "price": 79,
+          "basis": "includes 1 full-time practitioner, extra licences billed separately"
+        },
+        {
+          "name": "Thrive",
+          "price": 99,
+          "basis": "includes 1 full-time practitioner, extra licences billed separately"
+        }
+      ],
+      "addons": [
+        {
+          "name": "AI Scribe",
+          "price": "$15/mo per opted-in practitioner"
+        },
+        {
+          "name": "Group Telehealth",
+          "price": "$15/mo per opted-in practitioner"
+        },
+        {
+          "name": "Insurance Billing",
+          "price": "$20/mo + $5 per additional full-time practitioner"
+        },
+        {
+          "name": "Jane Websites",
+          "price": "$59/mo per clinic"
+        }
+      ],
+      "processing": "Online 2.85% + $0.25. In person 2.6% + $0.10.",
+      "caveats": [
+        "Practice and Thrive include one practitioner and bill extra licences per seat, but the per-licence amount is not stated on the page.",
+        "Because of that gap, the cost of a multi-practitioner clinic cannot be worked out from published pricing.",
+        "Balance caps usage at 20 appointments a month, which is a volume limit rather than a feature limit."
+      ]
+    },
+    {
+      "slug": "aesthetic-record",
+      "name": "Aesthetic Record",
+      "source": "https://www.aestheticrecord.com/pricing",
+      "verifiedOn": "2026-12-05",
+      "status": "verified",
+      "model": "Per user, low monthly + one-off onboarding",
+      "segment": "Medical aesthetics, EMR-first",
+      "plans": [
+        {
+          "name": "Essentials",
+          "price": 15,
+          "basis": "per user, plus $399 one-off onboarding"
+        },
+        {
+          "name": "Accelerator",
+          "price": 19,
+          "basis": "per user, plus $399 one-off onboarding"
+        },
+        {
+          "name": "Enterprise",
+          "price": null,
+          "basis": "contact us; onsite setup and travel billed separately"
+        }
+      ],
+      "addons": [
+        {
+          "name": "Cloud ePrescribing + EPCS",
+          "price": "$45 / $40 per prescriber"
+        },
+        {
+          "name": "Cloud ePrescribing",
+          "price": "$40 / $31 per prescriber"
+        },
+        {
+          "name": "ChartSmart AI",
+          "price": "$30/mo up to 50 charts, $50 up to 100, $75 unlimited"
+        },
+        {
+          "name": "LeadAR Start",
+          "price": "$97 to get started"
+        }
+      ],
+      "processing": "Not published.",
+      "caveats": [
+        "The $399 Startup & Onboarding Investment is a real first-year cost that no monthly figure reflects. On Essentials with five users it is more than four months of subscription.",
+        "The ePrescribing block lists two prices per product against a 6-month/Annual toggle without labelling which is which.",
+        "The LeadAR figure does not say whether $97 is one-off or monthly.",
+        "AR Pay and eFax Inbox are marked as costing extra with no figure."
+      ]
+    },
+    {
+      "slug": "pabau",
+      "name": "Pabau",
+      "source": "https://pabau.com/pricing",
+      "verifiedOn": "2026-12-05",
+      "status": "partial",
+      "model": "Per location, banded by team size",
+      "segment": "Clinics and med spas",
+      "plans": [
+        {
+          "name": "Solo (1 user)",
+          "price": 104,
+          "basis": "per location, US"
+        },
+        {
+          "name": "Team (2-3)",
+          "price": null,
+          "basis": "not published"
+        },
+        {
+          "name": "Medium (4-5)",
+          "price": null,
+          "basis": "not published"
+        },
+        {
+          "name": "Group (6-15)",
+          "price": null,
+          "basis": "not published"
+        },
+        {
+          "name": "Enterprise (16+)",
+          "price": null,
+          "basis": "not published, multiple locations"
+        }
+      ],
+      "processing": "Not published.",
+      "caveats": [
+        "Only the entry band carries a price. Every tier above one user requires a demo.",
+        "The page's own FAQ says $104 a month per location while its meta description says $104 a month for one user. Those are different claims.",
+        "Annual or prepaid discounts are advertised at up to 20%, but add-on prices are not listed at all.",
+        "Setup and onboarding are described without a fee."
+      ],
+      "addons": []
+    },
+    {
+      "slug": "mindbody",
+      "name": "Mindbody",
+      "source": "https://www.mindbodyonline.com/business/pricing",
+      "verifiedOn": "2026-12-05",
+      "status": "partial",
+      "model": "Tiered, quote-driven",
+      "segment": "Salon, spa, fitness, wellness",
+      "plans": [
+        {
+          "name": "Starter",
+          "price": null,
+          "basis": "no plan price published"
+        },
+        {
+          "name": "Accelerate",
+          "price": null,
+          "basis": "no plan price published"
+        },
+        {
+          "name": "Ultimate",
+          "price": null,
+          "basis": "no plan price published"
+        },
+        {
+          "name": "Enterprise",
+          "price": null,
+          "basis": "customised"
+        }
+      ],
+      "processing": "Not published.",
+      "caveats": [
+        "One figure appears on the whole page: starting at $79 per month per location, for North America and Asia. It is not attached to a named plan.",
+        "Every plan's call to action is 'Let's talk', so three of the four tiers cannot be compared on price with anything.",
+        "The page refers to discussing available discounts with sales, which means the published starting figure is not necessarily what anyone pays."
+      ],
+      "addons": []
+    },
+    {
+      "slug": "phorest",
+      "name": "Phorest",
+      "source": "https://www.phorest.com/us/pricing/",
+      "verifiedOn": "2026-12-05",
+      "status": "unpublished",
+      "model": "Quote only",
+      "segment": "Salons and med spas",
+      "plans": [],
+      "addons": [
+        {
+          "name": "2-Way SMS",
+          "price": "7,500 SMS for $99"
+        }
+      ],
+      "processing": "Not published.",
+      "caveats": [
+        "Six named plans \u2014 Starter, Grow, Complete Advantage, Elite, Core Aesthetics, Elevate Aesthetics \u2014 and not one carries a price.",
+        "The only dollar figure anywhere on the pricing page is an SMS bundle."
+      ]
+    },
+    {
       "slug": "vagaro",
       "name": "Vagaro",
       "source": "https://www.vagaro.com/pricing",
+      "verifiedOn": "2026-11-29",
       "status": "partial",
       "model": "Scales with bookable calendars, prices unpublished",
       "segment": "Solo to small team",
       "plans": [
-        { "name": "Base (Just Me)", "price": 23.99, "standard": 30, "basis": "exclusive rate for the first 6 months", "promo": true },
-        { "name": "2-7+ calendars", "price": null, "basis": "slider exists; no price published per tier" }
+        {
+          "name": "Base (Just Me)",
+          "price": 23.99,
+          "standard": 30,
+          "basis": "exclusive rate for the first 6 months",
+          "promo": true
+        },
+        {
+          "name": "2-7+ calendars",
+          "price": null,
+          "basis": "slider exists; no price published per tier"
+        }
       ],
       "addons": [
-        { "name": "Text Marketing", "price": "from $20/mo" },
-        { "name": "Forms", "price": "$10/mo" },
-        { "name": "Online Shopping Cart", "price": "$10/mo" },
-        { "name": "Vagaro MySite", "price": "$20/mo" },
-        { "name": "Branded App", "price": "$100/mo" },
-        { "name": "Payroll", "price": "$34/mo + $5 per employee" },
-        { "name": "QuickBooks / Xero", "price": "$10/mo / $30/mo" },
-        { "name": "Data Lake", "price": "$40/mo" }
+        {
+          "name": "Text Marketing",
+          "price": "from $20/mo"
+        },
+        {
+          "name": "Forms",
+          "price": "$10/mo"
+        },
+        {
+          "name": "Online Shopping Cart",
+          "price": "$10/mo"
+        },
+        {
+          "name": "Vagaro MySite",
+          "price": "$20/mo"
+        },
+        {
+          "name": "Branded App",
+          "price": "$100/mo"
+        },
+        {
+          "name": "Payroll",
+          "price": "$34/mo + $5 per employee"
+        },
+        {
+          "name": "QuickBooks / Xero",
+          "price": "$10/mo / $30/mo"
+        },
+        {
+          "name": "Data Lake",
+          "price": "$40/mo"
+        }
       ],
       "processing": "Not published. A free card reader requires Vagaro Merchant Services and a 12-month processing commitment, or a $150 early cancellation fee.",
       "caveats": [
@@ -109,26 +534,100 @@
       "slug": "zenoti",
       "name": "Zenoti",
       "source": "https://www.zenoti.com/",
+      "verifiedOn": "2026-11-29",
       "status": "unpublished",
       "model": "Quote only",
       "segment": "Chains and multi-location groups",
       "plans": [],
-      "addons": [],
       "processing": "Not published.",
       "caveats": [
         "Zenoti publishes no prices. Every figure circulating online is a third-party estimate, and we do not reproduce estimates as fact.",
         "Zenoti runs technology/integration and referral partner programs, so some published comparisons of its competitors are written by Zenoti itself."
-      ]
+      ],
+      "addons": []
     }
   ],
   "scenario": {
     "label": "One location, five providers, no add-ons, monthly billing",
     "rows": [
-      { "platform": "GlossGenius", "plan": "Gold", "monthly": 56, "note": "covers up to 9 staff" },
-      { "platform": "Boulevard", "plan": "Essentials", "monthly": 143, "note": "covers up to 5 providers" },
-      { "platform": "Mangomint", "plan": "Platform", "monthly": 170, "note": "$120 location + 5 x $10 user" },
-      { "platform": "Vagaro", "plan": "Base", "monthly": null, "note": "no price published for a 5-calendar team" },
-      { "platform": "Zenoti", "plan": "Quote only", "monthly": null, "note": "no published pricing" }
+      {
+        "platform": "Square Appointments",
+        "plan": "Free",
+        "monthly": 0,
+        "note": "per location; page states no staff limit"
+      },
+      {
+        "platform": "GlossGenius",
+        "plan": "Gold",
+        "monthly": 56,
+        "note": "covers up to 9 staff"
+      },
+      {
+        "platform": "Square Appointments",
+        "plan": "Plus",
+        "monthly": 49,
+        "note": "per location; better card rate than Free"
+      },
+      {
+        "platform": "Aesthetic Record",
+        "plan": "Essentials",
+        "monthly": 75,
+        "note": "5 x $15, plus $399 one-off onboarding"
+      },
+      {
+        "platform": "Fresha",
+        "plan": "Team",
+        "monthly": 74.75,
+        "note": "5 x $14.95, before marketplace commission"
+      },
+      {
+        "platform": "Boulevard",
+        "plan": "Essentials",
+        "monthly": 143,
+        "note": "covers up to 5 providers"
+      },
+      {
+        "platform": "Mangomint",
+        "plan": "Platform",
+        "monthly": 170,
+        "note": "$120 location + 5 x $10 user"
+      },
+      {
+        "platform": "Jane",
+        "plan": "Practice",
+        "monthly": null,
+        "note": "per-licence price for practitioners 2-5 not published"
+      },
+      {
+        "platform": "Mindbody",
+        "plan": "Starter",
+        "monthly": null,
+        "note": "no plan price published"
+      },
+      {
+        "platform": "Pabau",
+        "plan": "Medium (4-5)",
+        "monthly": null,
+        "note": "no price published above Solo"
+      },
+      {
+        "platform": "Vagaro",
+        "plan": "Base",
+        "monthly": null,
+        "note": "no price published for a 5-calendar team"
+      },
+      {
+        "platform": "Phorest",
+        "plan": "Quote only",
+        "monthly": null,
+        "note": "no published pricing"
+      },
+      {
+        "platform": "Zenoti",
+        "plan": "Quote only",
+        "monthly": null,
+        "note": "no published pricing"
+      }
     ]
   }
 }

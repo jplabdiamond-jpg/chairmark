@@ -17,11 +17,11 @@ import data from '../data/platforms.json';
         a review site. Where a vendor publishes nothing, that is what this page says. We do not
         reproduce third-party estimates as fact.
       </p>
-      <p><span class="stamp">All entries verified {data.verifiedOn}</span></p>
+      <p><span class="stamp">{data.platforms.length} platforms &middot; last checked {data.lastUpdated}</span></p>
     </div>
   </section>
 
   <div class="wrap">
-    {data.platforms.map((p) => <PlatformEntry p={p} verifiedOn={data.verifiedOn} />)}
+    {data.platforms.map((p) => <PlatformEntry p={p} />)}
   </div>
 </Base>

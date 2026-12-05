@@ -6,6 +6,9 @@ import { getCollection } from 'astro:content';
 const posts = (await getCollection('posts')).sort((a, b) => b.data.published.localeCompare(a.data.published));
 const money = (n) => '$' + Number(n).toLocaleString('en-US');
 const verifiedCount = data.platforms.filter((p) => p.status === 'verified').length;
+const noPrices = data.platforms.filter((p) => p.status === 'unpublished').length;
+const publishRates = data.platforms.filter((p) => !/^Not published/.test(p.processing)).length;
+const priceable = data.scenario.rows.filter((r) => r.monthly !== null).length;
 ---
 <Base
   title={null}
@@ -19,8 +22,8 @@ const verifiedCount = data.platforms.filter((p) => p.status === 'verified').leng
         <p class="lede measure">
           Four review sites quote four different prices for the same Boulevard plan. None matches
           Boulevard&rsquo;s page. One major vendor publishes a staff slider with no prices attached;
-          another publishes nothing at all. Chairmark reads each price off the vendor&rsquo;s own
-          pricing page, records the date, and says so plainly when there is nothing to read.
+          two publish nothing at all. Chairmark reads each price off the vendor&rsquo;s own pricing
+          page, records the date, and says so plainly when there is nothing to read.
         </p>
         <p class="measure">
           No star ratings. No ranked &ldquo;best of&rdquo; order sold to the highest bidder. Just the
@@ -31,16 +34,16 @@ const verifiedCount = data.platforms.filter((p) => p.status === 'verified').leng
       </div>
 
       <aside class="hero__side">
-        <span class="stamp">Verified {data.verifiedOn}</span>
+        <span class="stamp">Last checked {data.lastUpdated}</span>
         <dl>
           <dt>Platforms tracked</dt>
           <dd>{data.platforms.length}</dd>
-          <dt>Fully published pricing</dt>
+          <dt>Publish a full price list</dt>
           <dd>{verifiedCount} of {data.platforms.length}</dd>
-          <dt>Publish no card rates</dt>
-          <dd>3 of {data.platforms.length}</dd>
+          <dt>Publish their card rates</dt>
+          <dd>{publishRates} of {data.platforms.length}</dd>
           <dt>Publish no prices at all</dt>
-          <dd>1 of {data.platforms.length}</dd>
+          <dd>{noPrices} of {data.platforms.length}</dd>
         </dl>
       </aside>
     </div>
@@ -48,7 +51,7 @@ const verifiedCount = data.platforms.filter((p) => p.status === 'verified').leng
 
   <section class="wrap">
     <h2>The same salon, priced five ways</h2>
-    <p class="measure">{data.scenario.label}. Every figure traces to a vendor pricing page read on {data.verifiedOn}.</p>
+    <p class="measure">{data.scenario.label}. Every figure traces to a vendor pricing page, each read on the date shown in the <a href="/pricing">pricing index</a>.</p>
 
     <div class="table-scroll">
       <table class="data">
@@ -71,9 +74,10 @@ const verifiedCount = data.platforms.filter((p) => p.status === 'verified').leng
 
     <div class="callout measure">
       <p>
-        Two of the five cannot be priced for this salon from public information. That is the finding,
-        not a gap in the research &mdash; and it is why a subscription table is never the whole answer.
-        Card processing is usually the larger number, and three of these five do not publish it.
+        Only {priceable} of the {data.scenario.rows.length} rows below can be filled in at all. The rest
+        price this salon nowhere on their public pages. That is the finding, not a gap in the research
+        &mdash; and it is why a subscription table is never the whole answer. Card processing is usually
+        the larger number, and only {publishRates} of {data.platforms.length} platforms publish a rate.
       </p>
     </div>
   </section>
